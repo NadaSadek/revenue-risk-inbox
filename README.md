@@ -5,7 +5,7 @@ An AI-assisted review queue for triaging customer support messages by revenue ri
 - Live demo: https://revenue-risk-inbox.vercel.app/  
 - GitHub repo: [https://github.com/NadaSadek/revenue-risk-inbox](https://nadasadek.com/articles/designing-review-queue-for-revenue-risk-support-messages/)
 
-![Revenue Risk Inbox showing analyzed customer support messages](./public/screenshots/inbox-analyzed.png)
+![Revenue Risk Inbox showing analyzed customer support messages](./docs/screenshots/inbox-analyzed.png)
 
 
 ## Why this exists
@@ -36,7 +36,7 @@ The UI then displays the results in an inbox table and a detail drawer for revie
 4. The user opens a message to compare the original request with the AI review.
 5. High-risk or ambiguous cases are marked as needing human review.
 
-![Support request detail drawer showing a paid-but-locked customer message that needs review](./public/screenshots/detail-paid-locked.png)
+![Support request detail drawer showing a paid-but-locked customer message that needs review](./docs/screenshots/detail-paid-locked.png)
 
 ## AI behavior
 
@@ -99,7 +99,7 @@ The UI includes states for:
 - needs review
 - empty or unavailable AI review
 
-![Revenue Risk Inbox showing partially analyzed messages and not-analyzed rows](./public/screenshots/partial-analysis.png)
+![Revenue Risk Inbox showing partially analyzed messages and not-analyzed rows](./docs/screenshots/partial-analysis.png)
 
 ## Sample data
 
