@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { analyzeSupportRequests } from "@/lib/ai/analyzeSupportRequests";
 import { analyzeSupportRequestsBodySchema } from "@/lib/ai/schema";
+import { mockAnalysisByMessageId } from "@/lib/mock-analysis";
 
 export async function POST(request: Request) {
   try {
@@ -19,10 +20,9 @@ export async function POST(request: Request) {
     }
 
     if (process.env.ENABLE_LIVE_AI !== "true") {
-      return NextResponse.json(
-        { error: "Live AI analysis is disabled for this demo." },
-        { status: 403 }
-      );
+      return NextResponse.json({
+        analyses: Object.values(mockAnalysisByMessageId),
+      });
     }
 
     const analyses = await analyzeSupportRequests(result.data.supportRequests);
